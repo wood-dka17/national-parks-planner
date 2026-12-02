@@ -49,15 +49,15 @@
     "name": "Big Bend National Park",
     "parkCode": "bibe",
     "state": "TX",
-    "lat": 29.3278272156,
-    "lon": -103.20588915,
+    "lat": 29.2705194325,
+    "lon": -103.29934792,
     "url": "https://www.nps.gov/bibe/index.htm",
     "designation": "National Park",
     "description": "There is a place in Far West Texas where night skies are dark as coal and rivers carve temple-like canyons in ancient limestone. Here, at the end of the road, hundreds of bird species take refuge in a solitary mountain range surrounded by weather-beaten desert. Tenacious cactus bloom in sublime sout…",
     "entranceFee": 30,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "Big Bend National Park is always open. You can enter and exit at any time of the day or night. Park entrances are open 2…",
-    "visitorCenterName": "Panther Junction Visitor Center"
+    "visitorCenterName": "Chisos Basin Visitor Center"
   },
   {
     "id": 4,
@@ -206,13 +206,13 @@
     "name": "Cuyahoga Valley National Park",
     "parkCode": "cuva",
     "state": "OH",
-    "lat": 41.26258795,
-    "lon": -81.56030814000002,
+    "lat": 41.37258205,
+    "lon": -81.61302897999997,
     "url": "https://www.nps.gov/cuva/index.htm",
     "designation": "National Park",
     "description": "Though a short distance from the urban areas of Cleveland and Akron, Cuyahoga Valley National Park seems worlds away. The park is a refuge for native plants and wildlife, and provides routes of discovery for visitors. The winding Cuyahoga River gives way to deep forests, rolling hills, and open farm…",
     "operatingHours": "Cuyahoga Valley National Park is open everyday, 24 hours a day with the following exceptions: Brandywine Falls, Ledges, …",
-    "visitorCenterName": "Boston Mill Visitor Center"
+    "visitorCenterName": "Canal Exploration Center"
   },
   {
     "id": 15,
@@ -249,15 +249,15 @@
     "name": "Dry Tortugas National Park",
     "parkCode": "drto",
     "state": "FL",
-    "lat": 24.55074999902422,
-    "lon": -81.80657771972369,
+    "lat": 24.6278963565,
+    "lon": -82.8726460834,
     "url": "https://www.nps.gov/drto/index.htm",
     "designation": "National Park",
     "description": "Almost 70 miles (113 km) west of Key West lies the remote Dry Tortugas National Park. This 100-square mile park is mostly open water with seven small islands. Accessible only by boat or seaplane, the park is known the world over as the home of magnificent Fort Jefferson, picturesque blue waters, sup…",
     "entranceFee": 15,
     "entranceFeeDesc": "Entrance - Per Person",
     "operatingHours": "The Dry Tortugas is open 24 hours, 7 days a week. This includes holidays.",
-    "visitorCenterName": "Florida Keys Eco-Discovery Center"
+    "visitorCenterName": "Garden Key Visitor Center"
   },
   {
     "id": 18,
@@ -406,45 +406,45 @@
     "name": "Guadalupe Mountains National Park",
     "parkCode": "gumo",
     "state": "TX",
-    "lat": 31.8936224,
-    "lon": -104.8220597,
+    "lat": 31.9963104473,
+    "lon": -104.83341809,
     "url": "https://www.nps.gov/gumo/index.htm",
     "designation": "National Park",
     "description": "Come experience mountains and canyons, desert and dunes, night skies and spectacular vistas within a place unlike any other. Guadalupe Mountains National Park protects the world's most extensive Permian fossil reef, the four highest peaks in Texas, an environmentally diverse collection of flora and …",
     "entranceFee": 10,
     "entranceFeeDesc": "Entrance - Per Person",
     "operatingHours": "The Pine Springs area, including the campground, visitor center, trailhead, and associated parking areas are open and ac…",
-    "visitorCenterName": "Pine Springs Visitor Center"
+    "visitorCenterName": "Dog Canyon Ranger Station"
   },
   {
     "id": 29,
     "name": "Haleakalā National Park",
     "parkCode": "hale",
     "state": "HI",
-    "lat": 20.7594764691,
-    "lon": -156.246784345,
+    "lat": 20.7151168141,
+    "lon": -156.249859217,
     "url": "https://www.nps.gov/hale/index.htm",
     "designation": "National Park",
     "description": "This special place vibrates with stories of ancient and modern Hawaiian culture and protects the bond between the land and its people. The park also cares for endangered species, some of which exist nowhere else. Come visit this special place - renew your spirit amid stark volcanic landscapes and su…",
     "entranceFee": 30,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "The Summit and Kīpahulu Districts of Haleakalā are open 24 hours a day. A sunrise reservation is required for entry betw…",
-    "visitorCenterName": "Headquarters Visitor Center"
+    "visitorCenterName": "Haleakalā Visitor Center"
   },
   {
     "id": 30,
     "name": "Hawaiʻi Volcanoes National Park",
     "parkCode": "havo",
     "state": "HI",
-    "lat": 19.432711091286315,
-    "lon": -155.27392816569613,
+    "lat": 19.064414790973146,
+    "lon": -155.67782199388546,
     "url": "https://www.nps.gov/havo/index.htm",
     "designation": "National Park",
     "description": "Hawai‘i Volcanoes National Park protects some of the most unique geological, biological, and cherished cultural landscapes in the world. Extending from sea level to 13,680 feet, the park encompasses the summits of two of the world's most active volcanoes - Kīlauea and Mauna Loa - and is a designated…",
     "entranceFee": 30,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "Hawai‘i Volcanoes National Park is open 7 days a week, 24 hours a day including holidays.",
-    "visitorCenterName": "Welcome Center"
+    "visitorCenterName": "Kahuku Visitor Contact Station"
   },
   {
     "id": 31,
@@ -494,15 +494,15 @@
     "name": "Joshua Tree National Park",
     "parkCode": "jotr",
     "state": "CA",
-    "lat": 34.13387197423593,
-    "lon": -116.31545986179077,
+    "lat": 33.7485107554,
+    "lon": -115.824081943,
     "url": "https://www.nps.gov/jotr/index.htm",
     "designation": "National Park",
     "description": "Two distinct desert ecosystems, the Mojave and the Colorado, come together in Joshua Tree National Park. A fascinating variety of plants and animals make their homes in a land sculpted by strong winds and occasional torrents of rain. Dark night skies, a rich cultural history, and surreal geologic fe…",
     "entranceFee": 30,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "Joshua Tree National Park is open 24 hours a day, 7 days a week, 365 days a year. Visitation increases as temperatures m…",
-    "visitorCenterName": "Joshua Tree Visitor Center"
+    "visitorCenterName": "Cottonwood Visitor Center"
   },
   {
     "id": 35,
@@ -522,13 +522,13 @@
     "name": "Kenai Fjords National Park",
     "parkCode": "kefj",
     "state": "AK",
-    "lat": 60.18832584166407,
-    "lon": -149.6316518248616,
+    "lat": 60.1162744861,
+    "lon": -149.439743423,
     "url": "https://www.nps.gov/kefj/index.htm",
     "designation": "National Park",
     "description": "At the edge of the Kenai Peninsula lies a land where the ice age lingers. Nearly 40 glaciers flow from the Harding Icefield, Kenai Fjords' crowning feature. Wildlife thrives in icy waters and lush forests along the fjords once carved by the vast expanse of ice. Today, shrinking glaciers bear witness…",
     "operatingHours": "The park is open year-round.  The primary months to visit are June, July, and August.  There are reduced services in the…",
-    "visitorCenterName": "Exit Glacier Nature Center"
+    "visitorCenterName": "Kenai Fjords National Park Visitor Center"
   },
   {
     "id": 37,
@@ -619,13 +619,13 @@
     "name": "New River Gorge National Park & Preserve",
     "parkCode": "neri",
     "state": "WV",
-    "lat": 37.831658,
-    "lon": -81.064841,
+    "lat": 37.957294,
+    "lon": -81.07879,
     "url": "https://www.nps.gov/neri/index.htm",
     "designation": "National Park & Preserve",
     "description": "A rugged, whitewater river flowing northward through deep canyons, the New River is among the oldest rivers on the continent. The park encompasses over 70,000 acres of land along the New River, is rich in cultural and natural history, and offers an abundance of scenic and recreational opportunities.",
     "operatingHours": "The park itself is open 24 hour a day, year round. The park's two main visitor centers at Canyon Rim and Sandstone are o…",
-    "visitorCenterName": "Grandview Visitor Center"
+    "visitorCenterName": "Thurmond Depot Visitor Center"
   },
   {
     "id": 44,
@@ -645,30 +645,30 @@
     "name": "Olympic National Park",
     "parkCode": "olym",
     "state": "WA",
-    "lat": 47.602878078471015,
-    "lon": -124.36967655606401,
+    "lat": 47.86086245157094,
+    "lon": -123.93479170615859,
     "url": "https://www.nps.gov/olym/index.htm",
     "designation": "National Park",
     "description": "With its incredible range of precipitation and elevation, diversity is the hallmark of Olympic National Park. Encompassing nearly a million acres, the park protects a vast wilderness, thousands of years of human history, and several distinctly different ecosystems, including glacier-capped mountains…",
     "entranceFee": 30,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "Olympic National Park is open 24 hours a day year-round, although some roads, campgrounds and facilities are open season…",
-    "visitorCenterName": "Kalaloch Ranger Station"
+    "visitorCenterName": "Hoh Rain Forest Visitor Center"
   },
   {
     "id": 46,
     "name": "Petrified Forest National Park",
     "parkCode": "pefo",
     "state": "AZ",
-    "lat": 34.8151527674,
-    "lon": -109.865823355,
+    "lat": 35.0655779315,
+    "lon": -109.781576685,
     "url": "https://www.nps.gov/pefo/index.htm",
     "designation": "National Park",
     "description": "A landscape where deep time lies fully on display, Petrified Forest National Park blends colorful badlands, vast grasslands, and one of the world’s largest and most vivid collections of petrified wood. Spanning more than 200 million years of geologic history, the park protects ancient fossils, ances…",
     "entranceFee": 25,
     "entranceFeeDesc": "Entrance - Private Vehicle",
     "operatingHours": "Park Road hours of operation may change due to weather or safety issues. Closed Thanksgiving and Christmas.",
-    "visitorCenterName": "Rainbow Forest Museum"
+    "visitorCenterName": "Painted Desert Visitor Center"
   },
   {
     "id": 47,
